@@ -1,1 +1,0 @@
-requirement : Account closure
