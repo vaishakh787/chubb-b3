@@ -1,1 +1,2 @@
-Welcome to chubb
+Welcome to GIT chubb
+first day
