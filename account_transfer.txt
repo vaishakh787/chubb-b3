@@ -2,3 +2,4 @@ feature : fund transfer
 NEFT transfer 
 RTGS transfer
 IMPS transfer
+Lmaoo transfer
